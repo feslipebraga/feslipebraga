@@ -1,7 +1,7 @@
 # 👨‍💻 About Me
 
 🎓 Systems Information student  
-💻 Front-End Developer in progress  
+💻 Fullstack Developer in progress  
 🚀 Focused on building clean and functional web applications
 
 ---
