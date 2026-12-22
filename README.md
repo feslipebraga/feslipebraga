@@ -1,6 +1,5 @@
 # 👨‍💻 About Me
 
-🎓 Systems Information student  
 💻 Fullstack Developer in progress  
 🚀 Focused on building clean and functional web applications
 
@@ -13,7 +12,6 @@
   <img alt="HTML5" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
   <img alt="CSS3" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
   <img alt="Python" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img alt="Java" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
   <img alt="MySQL" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
   <img alt="PostgreSQL" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
 </div>
@@ -24,7 +22,7 @@
 
 - 📚 Learning React
 - 🧪 Building personal projects
-- 🎯 Looking for opportunities and freelance work
+- 🎯 Looking for opportunities
 
 ---
 
