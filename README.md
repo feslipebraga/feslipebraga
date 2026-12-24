@@ -1,11 +1,11 @@
-# 👨‍💻 About Me
+# About Me
 
-💻 Fullstack Developer in progress  
-🚀 Focused on building clean and functional web applications
+Fullstack Developer in progress  
+Focused on building clean and functional web applications
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 <div align="center">
   <img alt="JavaScript" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
@@ -18,15 +18,15 @@
 
 ---
 
-## 📌 Currently
+## Currently
 
-- 📚 Learning React
-- 🧪 Building personal projects
-- 🎯 Looking for opportunities
+- Learning React
+- Building personal projects
+- Looking for opportunities
 
 ---
 
-## 📫 Let's connect
+## Let's connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/feslipebraga" target="_blank">
