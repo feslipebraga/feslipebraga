@@ -1,41 +1,26 @@
-# About Me
+# Felipe Braga
 
-Fullstack Developer in progress  
-Focused on building clean and functional web applications
+**Desenvolvimento Full Stack** · Estudante de Sistemas de Informação · Brasil
 
----
+Desenvolvo aplicações web com JavaScript e TypeScript, de interfaces responsivas a APIs REST. No momento, meu foco é React e Node.js, e **busco oportunidades de vaga júnior**.
 
-## Technologies & Tools
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/feslipebraga)
+[![E-mail](https://img.shields.io/badge/E--mail-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:feslipebraga@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-128C7E?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/5547999610461)
 
-<div align="center">
-  <img alt="JavaScript" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-  <img alt="HTML5" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-  <img alt="CSS3" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
-  <img alt="Python" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-  <img alt="MySQL" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-  <img alt="PostgreSQL" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-</div>
+## Projetos em destaque
 
----
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [**Habits Tracker**](https://github.com/feslipebraga/habitsTracker) | API de acompanhamento de hábitos, com CRUD e validação de dados. Em andamento. | TypeScript, Express, SQLite |
+| [**Oncology Care API**](https://github.com/feslipebraga/oncology-care-api) | API REST para um sistema de suporte e monitoramento de pacientes oncológicos. Projeto de TCC, em andamento. | Node.js, Express, Prisma, MongoDB |
+| [**Fokus Timer**](https://github.com/feslipebraga/fokus-timer) · [Ver site](https://feslipebraga.github.io/fokus-timer/) | Timer Pomodoro com modos de foco e descanso, música ambiente e lista de tarefas salva no navegador. | JavaScript, HTML, CSS |
+| [**Jornada Viagens**](https://github.com/feslipebraga/jornada-viagens) · [Ver site](https://feslipebraga.github.io/jornada-viagens/) | Site responsivo para uma agência de viagens, feito sem frameworks. | JavaScript, HTML, CSS |
 
-## Currently
+## Tecnologias
 
-- Learning React
-- Building personal projects
-- Looking for opportunities
-
----
-
-## Let's connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/feslipebraga" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:feslipebraga@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://wa.me/5547999610461" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-</div>
+- **Linguagens:** JavaScript, TypeScript, Python, SQL
+- **Front-end:** HTML, CSS, React (em aprendizado)
+- **Back-end:** Node.js, Express, Prisma
+- **Bancos de dados:** PostgreSQL, MySQL, MongoDB, SQLite
+- **Ferramentas:** Git, GitHub
